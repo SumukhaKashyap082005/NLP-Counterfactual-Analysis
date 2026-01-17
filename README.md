@@ -83,7 +83,9 @@ It highlights the importance of causal and confidence-aware evaluation
 for responsible NLP system assessment.
 
 ## 10. References
-- Counterfactual Fairness Evaluation Dataset:
+1. Counterfactual Fairness Evaluation Dataset:
   https://github.com/google-deepmind/counterfactual_fairness_evaluation_dataset
+2. "This project explores stability metrics similar to the 'Counterfactual Generation' approach proposed by Gat, Sharma, et al. in 'Faithful Explanations of Black-box NLP Models...' (ICLR 2024)."
+
 
 
